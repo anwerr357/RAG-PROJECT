@@ -38,7 +38,6 @@ The system consists of three main components:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/tarek-gritli/local-rag.git
 cd local-rag
 ```
 
