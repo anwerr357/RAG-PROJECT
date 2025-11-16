@@ -1,0 +1,12 @@
+numpy
+ollama
+opensearch-py
+pdf2image
+pillow
+pypdf2
+pytesseract
+python-dotenv
+requests
+sentence-transformers
+streamlit
+torch
