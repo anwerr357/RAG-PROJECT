@@ -51,7 +51,7 @@ def render_upload_page() -> None:
                 st.session_state["embedding_models_loaded"] = True
         logger.info("Embedding models loaded.")
 
-    UPLOAD_DIR = "uploaded_files"
+    UPLOAD_DIR = "scraped_pdfs"
     os.makedirs(UPLOAD_DIR, exist_ok=True)
 
     # Initialize OpenSearch client

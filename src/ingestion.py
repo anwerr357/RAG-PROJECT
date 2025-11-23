@@ -89,5 +89,6 @@ def delete_documents_by_document_name(document_name: str) -> Dict[str, Any]:
     return response
 
 if(__name__ == "__main__"):
+    print("hello worldv")
     client = get_opensearch_client()
     delete_index(client)

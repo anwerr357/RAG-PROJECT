@@ -3,3 +3,6 @@ __pycache__
 venv
 .env
 uploaded_files
+node_modules
+env
+venv

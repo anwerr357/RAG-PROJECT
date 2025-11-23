@@ -52,6 +52,10 @@ bash scripts/start-containers.sh
 ```bash
 pip install -r requirements.txt
 ```
+#### If anything happens within the installation it could be pip internal error try to run this command : 
+```
+puthon -m pip install -upgrade pip setuptools wheel 
+```
 
 ### 4. Set Up Environment Variables
 

@@ -21,11 +21,11 @@ def apply_custom_css() -> None:
         <style>
         /* Main background and text colors */
         body {
-            background-color: #f0f8ff;  /* Light cyan background */
+              /* Light cyan background */
             color: #002B5B;  /* Dark blue text for readability */
         }
         .sidebar .sidebar-content {
-            background-color: #006d77;  /* Dark cyan sidebar background */
+             /* Dark cyan sidebar background */
             color: white;
             padding: 20px;
             border-right: 2px solid #003d5c;  /* Darker border */
@@ -34,7 +34,7 @@ def apply_custom_css() -> None:
             color: white;  /* White text for sidebar headings */
         }
         .block-container {
-            background-color: white;  /* White content background */
+            /* White content background */
             border-radius: 10px;
             padding: 20px;
             box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);  /* Subtle shadow for modern look */
