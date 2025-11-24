@@ -4,12 +4,52 @@
       "number_of_shards": 1,
       "number_of_replicas": 0,
       "knn": true
+    },
+    "analysis": {
+      "filter": {
+        "word_delimiter_filter": {
+          "type": "word_delimiter_graph",
+          "preserve_original": false
+        },
+        "synonym_filter": {
+          "type": "synonym_graph",
+          "synonyms": [
+            "eurocycles, euro cycles",
+            "bhbank, bh bank"
+          ]
+        }
+      },
+      "analyzer": {
+        "custom_text_analyzer": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": [
+            "lowercase",
+            "asciifolding",
+            "word_delimiter_filter",
+            "flatten_graph"
+          ]
+        },
+        "custom_search_analyzer": {
+          "type": "custom",
+          "tokenizer": "standard",
+          "filter": [
+            "lowercase",
+            "asciifolding",
+            "synonym_filter",
+            "word_delimiter_filter",
+            "flatten_graph"
+          ]
+        }
+      }
     }
   },
   "mappings": {
     "properties": {
       "text": {
-        "type": "text"
+        "type": "text",
+        "analyzer": "custom_text_analyzer",
+        "search_analyzer": "custom_search_analyzer"
       },
       "embedding": {
         "type": "knn_vector",

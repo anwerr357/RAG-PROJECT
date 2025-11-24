@@ -37,7 +37,6 @@ st.markdown(
 )
 logger.info("Custom CSS applied.")
 
-
 def render_chatbot_page() -> None:
     st.title("AInvestor 🤖")
     model_loading_placeholder = st.empty()

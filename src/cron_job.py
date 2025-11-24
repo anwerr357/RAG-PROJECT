@@ -231,6 +231,9 @@ def main():
         "https://www.cmf.tn/?q=fr/indicateurs",
         "https://www.cmf.tn/?q=fr/communiques-societes",
         "https://www.cmf.tn/?q=fr/communiques-cmf",
+        "https://www.cmf.tn/indicateurs-d-activit-",
+        "https://www.cmf.tn/consultation-des-tats-financier-des-soci-t-s-faisant-ape",
+        "https://www.cmf.tn/bulletin-officiel"
     ]
                                                                                        
     # Optional: Filter for specific PDF patterns (e.g., quarterly reports "indic")
